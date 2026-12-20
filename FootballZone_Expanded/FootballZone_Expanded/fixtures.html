@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>FootballZone | Fixtures</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">FZ</span> Football<span>Zone</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links"><a href="index.html">Home</a><a href="teams.html">Teams</a><a href="players.html">Players</a><a class="active" href="fixtures.html">Fixtures</a></nav><button class="theme-toggle" type="button" aria-label="Switch theme">☼</button></header>
+<main class="page-main">
+  <section class="page-banner"><p class="eyebrow">MATCH CENTRE</p><h1>Game day <span>starts here.</span></h1><p>Use the filters to find a match in our sample fixture list.</p></section>
+  <section class="section">
+    <div class="fixture-controls">
+      <label class="search-box"><span>⌕</span><input id="fixtureSearch" type="search" placeholder="Search a team..." aria-label="Search fixtures"></label>
+      <label class="select-label">Competition
+        <select id="leagueFilter"><option value="all">All competitions</option><option value="Premier League">Premier League</option><option value="La Liga">La Liga</option><option value="Bundesliga">Bundesliga</option><option value="Ligue 1">Ligue 1</option></select>
+      </label>
+      <button id="resetFilters" class="btn btn-outline reset-btn" type="button">Reset filters</button>
+    </div>
+    <div class="table-wrap"><table class="fixture-table"><thead><tr><th>DATE</th><th>COMPETITION</th><th>HOME TEAM</th><th></th><th>AWAY TEAM</th><th>STATUS</th></tr></thead><tbody id="fixtureBody">
+      <tr data-league="La Liga" data-teams="real madrid barcelona"><td>Sample date</td><td>La Liga</td><td>Real Madrid</td><td class="versus">VS</td><td>Barcelona</td><td><span class="status">Upcoming</span></td></tr>
+      <tr data-league="Premier League" data-teams="liverpool manchester city"><td>Sample date</td><td>Premier League</td><td>Liverpool</td><td class="versus">VS</td><td>Manchester City</td><td><span class="status">Upcoming</span></td></tr>
+      <tr data-league="Bundesliga" data-teams="bayern munich borussia dortmund"><td>Sample date</td><td>Bundesliga</td><td>Bayern Munich</td><td class="versus">VS</td><td>Borussia Dortmund</td><td><span class="status">Upcoming</span></td></tr>
+      <tr data-league="Ligue 1" data-teams="paris saint germain marseille"><td>Sample date</td><td>Ligue 1</td><td>Paris Saint-Germain</td><td class="versus">VS</td><td>Marseille</td><td><span class="status">Upcoming</span></td></tr>
+      <tr data-league="Premier League" data-teams="arsenal chelsea"><td>Sample date</td><td>Premier League</td><td>Arsenal</td><td class="versus">VS</td><td>Chelsea</td><td><span class="status">Upcoming</span></td></tr>
+      <tr data-league="La Liga" data-teams="atletico madrid sevilla"><td>Sample date</td><td>La Liga</td><td>Atlético Madrid</td><td class="versus">VS</td><td>Sevilla</td><td><span class="status">Upcoming</span></td></tr>
+      <tr data-league="Bundesliga" data-teams="rb leipzig leverkusen"><td>Sample date</td><td>Bundesliga</td><td>RB Leipzig</td><td class="versus">VS</td><td>Leverkusen</td><td><span class="status">Upcoming</span></td></tr>
+      <tr data-league="Premier League" data-teams="tottenham newcastle"><td>Sample date</td><td>Premier League</td><td>Tottenham</td><td class="versus">VS</td><td>Newcastle</td><td><span class="status">Upcoming</span></td></tr>
+    </tbody></table></div>
+    <p id="fixtureEmpty" class="empty-state" hidden>No fixtures match these filters.</p>
+    <p class="helper-text">Project note: fixture dates are placeholders and this website does not show live scores or live schedules.</p>
+  </section>
+</main>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">FZ</span> Football<span>Zone</span></a><p>Made for fans of the beautiful game.</p><small>© <span class="year"></span> FootballZone. Student project.</small></footer>
+</body></html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>FootballZone | Teams</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">FZ</span> Football<span>Zone</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links"><a href="index.html">Home</a><a class="active" href="teams.html">Teams</a><a href="players.html">Players</a><a href="fixtures.html">Fixtures</a></nav><button class="theme-toggle" type="button" aria-label="Switch theme">☼</button></header>
+<main class="page-main">
+  <section class="page-banner"><p class="eyebrow">CLUB DIRECTORY</p><h1>Big clubs. <span>Big history.</span></h1><p>Search the collection and choose a club to learn more.</p></section>
+  <section class="section">
+    <div class="toolbar"><label class="search-box"><span>⌕</span><input id="teamSearch" type="search" placeholder="Search club or country..." aria-label="Search teams"></label><span id="teamCount" class="result-count">6 teams</span></div>
+    <div class="team-grid" id="teamGrid">
+      <article class="team-card" data-search="real madrid spain la liga"><div class="team-symbol">RM</div><div><span class="card-kicker">SPAIN · LA LIGA</span><h3>Real Madrid</h3><p>Known for a rich European history and a winning tradition.</p></div><span class="team-number">01</span></article>
+      <article class="team-card" data-search="barcelona spain la liga"><div class="team-symbol">FCB</div><div><span class="card-kicker">SPAIN · LA LIGA</span><h3>FC Barcelona</h3><p>Recognised for its football philosophy and famous academy.</p></div><span class="team-number">02</span></article>
+      <article class="team-card" data-search="manchester city england premier league"><div class="team-symbol">MCI</div><div><span class="card-kicker">ENGLAND · PREMIER LEAGUE</span><h3>Manchester City</h3><p>A modern English powerhouse known for possession football.</p></div><span class="team-number">03</span></article>
+      <article class="team-card" data-search="liverpool england premier league"><div class="team-symbol">LFC</div><div><span class="card-kicker">ENGLAND · PREMIER LEAGUE</span><h3>Liverpool</h3><p>A historic club with a famous anthem and passionate supporters.</p></div><span class="team-number">04</span></article>
+      <article class="team-card" data-search="bayern munich germany bundesliga"><div class="team-symbol">FCB</div><div><span class="card-kicker">GERMANY · BUNDESLIGA</span><h3>Bayern Munich</h3><p>One of Germany's most successful and widely followed clubs.</p></div><span class="team-number">05</span></article>
+      <article class="team-card" data-search="paris saint germain france ligue 1 psg"><div class="team-symbol">PSG</div><div><span class="card-kicker">FRANCE · LIGUE 1</span><h3>Paris Saint-Germain</h3><p>A leading French club based in the capital city of Paris.</p></div><span class="team-number">06</span></article>
+    </div>
+    <p id="teamEmpty" class="empty-state" hidden>No teams match your search. Try another name.</p>
+  </section>
+</main>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">FZ</span> Football<span>Zone</span></a><p>Made for fans of the beautiful game.</p><small>© <span class="year"></span> FootballZone. Student project.</small></footer>
+</body></html>

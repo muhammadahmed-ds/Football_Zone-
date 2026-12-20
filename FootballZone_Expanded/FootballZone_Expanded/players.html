@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>FootballZone | Players</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head>
+<body>
+<header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">FZ</span> Football<span>Zone</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="nav-links"><a href="index.html">Home</a><a href="teams.html">Teams</a><a class="active" href="players.html">Players</a><a href="fixtures.html">Fixtures</a></nav><button class="theme-toggle" type="button" aria-label="Switch theme">☼</button></header>
+<main class="page-main">
+  <section class="page-banner"><p class="eyebrow">PLAYER SPOTLIGHT</p><h1>Meet the <span>game changers.</span></h1><p>Search player profiles by name, club or position.</p></section>
+  <section class="section">
+    <div class="toolbar"><label class="search-box"><span>⌕</span><input id="playerSearch" type="search" placeholder="Search player, club or position..." aria-label="Search players"></label><span id="playerCount" class="result-count">4 players</span></div>
+    <div class="player-grid" id="playerGrid">
+      <article class="player-card" data-search="cristiano ronaldo portugal forward al nassr"><div class="player-number">07</div><div class="player-avatar">CR7</div><div class="player-info"><span class="card-kicker">PORTUGAL · FORWARD</span><h3>Cristiano Ronaldo</h3><p>Club: Al Nassr</p><p class="player-description">Known for dedication, athleticism and an outstanding goal-scoring career.</p></div><button class="favorite-btn" type="button" aria-pressed="false" aria-label="Add Cristiano Ronaldo to favourites">♡</button></article>
+      <article class="player-card" data-search="lionel messi argentina forward inter miami"><div class="player-number">10</div><div class="player-avatar avatar-two">LM</div><div class="player-info"><span class="card-kicker">ARGENTINA · FORWARD</span><h3>Lionel Messi</h3><p>Club: Inter Miami</p><p class="player-description">Celebrated for close control, creativity and exceptional playmaking.</p></div><button class="favorite-btn" type="button" aria-pressed="false" aria-label="Add Lionel Messi to favourites">♡</button></article>
+      <article class="player-card" data-search="kylian mbappe france forward real madrid"><div class="player-number">09</div><div class="player-avatar avatar-three">KM</div><div class="player-info"><span class="card-kicker">FRANCE · FORWARD</span><h3>Kylian Mbappé</h3><p>Club: Real Madrid</p><p class="player-description">Known for speed, movement and dangerous attacking runs.</p></div><button class="favorite-btn" type="button" aria-pressed="false" aria-label="Add Kylian Mbappé to favourites">♡</button></article>
+      <article class="player-card" data-search="jude bellingham england midfielder real madrid"><div class="player-number">05</div><div class="player-avatar avatar-four">JB</div><div class="player-info"><span class="card-kicker">ENGLAND · MIDFIELDER</span><h3>Jude Bellingham</h3><p>Club: Real Madrid</p><p class="player-description">A dynamic midfielder recognised for energy and technical ability.</p></div><button class="favorite-btn" type="button" aria-pressed="false" aria-label="Add Jude Bellingham to favourites">♡</button></article>
+    </div>
+    <p id="playerEmpty" class="empty-state" hidden>No players match your search.</p>
+    <p class="helper-text">Tip: press the heart to save a player to your favourites on this browser.</p>
+  </section>
+</main>
+<footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">FZ</span> Football<span>Zone</span></a><p>Made for fans of the beautiful game.</p><small>© <span class="year"></span> FootballZone. Student project.</small></footer>
+</body></html>
